@@ -1,0 +1,114 @@
+/* Shared Container Style */
+.dashboard-section {
+  background-color: rgba(255,255,255,0.95);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 30px;
+}
+
+/* Headings */
+.dashboard-section h3 {
+  color: #0a4f8b;
+  margin-bottom: 20px;
+}
+
+/* Form Layout */
+.dashboard-section form {
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-section input,
+.dashboard-section select {
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Buttons */
+.dashboard-section button {
+  padding: 12px;
+  background-color: #cc5500;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dashboard-section button:hover {
+  background-color: #aa4400;
+}
+
+/* Booking History */
+.booking-history {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+}
+
+.booking-history h4 {
+  margin-bottom: 10px;
+  color: #0a4f8b;
+}
+
+.booking-history p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Booking Table Container with Scrollbars */
+.booking-table-container {
+  max-height: 400px;
+  overflow: auto; /* Enables both horizontal and vertical scroll */
+  background-color: #f9f9f9;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Booking Table Styling */
+.booking-table {
+  min-width: 800px; /* Ensures horizontal scroll if needed */
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.booking-table th,
+.booking-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+  color: #333;
+}
+
+.booking-table th {
+  background-color: #eaeaea;
+  font-weight: 600;
+  color: #0a4f8b;
+}
+
+/* Action Buttons in Table */
+.booking-table button {
+  margin-right: 8px;
+  padding: 6px 10px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  background-color: #0a4f8b;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.booking-table button:hover {
+  background-color: #063b6d;
+}

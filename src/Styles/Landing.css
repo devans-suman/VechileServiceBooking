@@ -1,0 +1,82 @@
+/* Wrapper */
+.landing-wrapper {
+  min-height: 100vh;
+  padding: 20px;
+  background-image: url('../assets/pic1transparency.JPG');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  backdrop-filter: blur(2px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative; /* Needed for absolute positioning of Home text */
+}
+
+/* Top-right Home Text */
+.home-text {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 16px;
+  color: #31373b;
+  font-weight: 500;
+  cursor: pointer;
+  z-index: 1000;
+  transition: color 0.3s ease;
+}
+
+.home-text:hover {
+  color: #005fa3;
+}
+
+/* Heading */
+.landing-wrapper h2 {
+  font-size: 32px;
+  color: #323234;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+  margin: 80px 0 5px;
+}
+
+/* Login Card Container */
+.login-card-container {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+/* Individual Login Card */
+.login-card {
+  background-color: rgba(255,255,255,0.95);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  width: 250px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+/* Login Image */
+.login-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  margin-bottom: 16px;
+  border-radius: 50%;
+}
+
+/* Login Title */
+.login-card h3 {
+  font-size: 18px;
+  color: #0a4f8b;
+  margin-top: 10;
+}

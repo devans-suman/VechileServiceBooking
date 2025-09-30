@@ -1,0 +1,59 @@
+.admin-login-wrapper {
+  min-height: 100vh;
+  padding: 40px;
+  background-image: url('../assets/pic1transparency.JPG');
+  background-size: cover;
+  background-position: center;
+  backdrop-filter: blur(2px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-login-heading {
+  font-size: 32px;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+  margin-bottom: 20px;
+}
+
+.admin-login-input {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.admin-login-button {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #cc5500;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 400px;
+}
+
+.admin-login-button:hover {
+  background-color: #aa4400;
+}
+
+.admin-login-link {
+  margin-top: 20px;
+  color: #141515;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.admin-login-link:hover {
+  text-decoration: underline;
+}

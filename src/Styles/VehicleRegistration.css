@@ -1,0 +1,68 @@
+.vehicle-registration-section {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.vehicle-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vehicle-list {
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+}
+
+.vehicle-list h4 {
+  margin-bottom: 16px;
+  color: #0a4f8b;
+}
+
+.vehicle-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  background-color: #f9f9f9;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.vehicle-line span {
+  flex: 1 1 auto;
+  font-weight: 500;
+  color: #333;
+}
+
+.vehicle-line input {
+  flex: 1 1 150px;
+  min-width: 120px;
+  padding: 8px 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.vehicle-line button {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #0a4f8b;
+  color: white;
+  cursor: pointer;
+}
+
+.vehicle-line button:hover {
+  background-color: #063b6d;
+}
+
+.no-vehicles {
+  font-style: italic;
+  color: #666;
+}

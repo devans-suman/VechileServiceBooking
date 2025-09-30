@@ -1,0 +1,128 @@
+/* Main Dashboard Background */
+.admin-dashboard-wrapper {
+  min-height: 100vh;
+  padding: 40px;
+  background-image: url('../assets/pic1transparency.JPG');
+  background-size: cover;
+  background-position: center;
+  backdrop-filter: blur(2px);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 85vw;         /* ✅ More than ¾, less than full */
+max-width: 1400px;   /* ✅ Optional: prevent stretching on large screens */
+margin: 0 auto;      /* ✅ Center horizontally */
+
+}
+
+/* Section Card Style */
+.admin-section {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+ 
+}
+
+/* Section Headings */
+.admin-section h4 {
+  font-size: 24px;
+  color: #0a4f8b;
+  margin-bottom: 16px;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Paragraphs and Labels */
+.admin-section p {
+  font-size: 15px;
+  margin: 6px 0;
+  color: #333;
+}
+
+/* Select Dropdown */
+.admin-section select {
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background-color: #fff;
+}
+
+/* Buttons */
+.admin-section button {
+  margin-right: 10px;
+  margin-top: 10px;
+  padding: 10px 16px;
+  background-color: #cc5500;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.admin-section button:hover {
+  background-color: #aa4400;
+}
+
+/* Table Styling */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+  color: #333;
+}
+
+.admin-table th {
+  background-color: #eaeaea;
+  font-weight: 600;
+  color: #0a4f8b;
+}
+
+/* Invoice Card */
+.invoice-card {
+  background-color: #fff;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* Admin Profile Welcome */
+.admin-profile {
+  background-color: rgba(255,255,255,0.95);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.admin-profile h3 {
+  font-size: 28px;
+  color: #0a4f8b;
+  margin-bottom: 10px;
+}
+
+.admin-profile p {
+  font-size: 16px;
+  color: #333;
+}
+
+
+.booking-scroll-container {
+  max-height: 400px; /* Adjust height as needed */
+  overflow-y: auto;
+  margin-top: 10px;
+  border-radius: 8px;
+  box-shadow: inset 0 0 6px rgba(0,0,0,0.1);
+}

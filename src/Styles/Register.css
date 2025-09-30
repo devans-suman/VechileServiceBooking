@@ -1,0 +1,130 @@
+/* Wrapper for full-page registration */
+.register-wrapper {
+  min-height: 100vh;
+  padding: 40px;
+  background-image: url('../assets/pic1transparency.JPG');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  backdrop-filter: blur(2px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Heading */
+.register-heading {
+  font-size: 32px;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+  margin-bottom: 20px;
+}
+
+/* Form container */
+.register-form {
+  width: 100%;
+  max-width: 400px;
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* Labels (if used) */
+.register-form label {
+  font-weight: 600;
+  margin-top: 12px;
+  color: #0a4f8b;
+  text-align: left;
+}
+
+/* Input fields */
+.register-form input,
+.register-form select {
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+}
+
+/* Country code + phone layout */
+.phone-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.phone-group select {
+  flex: 1;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background-color: #fff;
+}
+
+.phone-group input {
+  flex: 2;
+}
+
+/* Submit button */
+.register-form button {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #cc5500;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.register-form button:hover {
+  background-color: #aa4400;
+}
+
+/* Links below form */
+.register-links {
+  margin-top: 20px;
+}
+
+.register-links a {
+  color: #0077cc;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.register-links a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  .register-form {
+    padding: 20px;
+  }
+
+  .register-heading {
+    font-size: 26px;
+  }
+
+  .phone-group {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .phone-group select,
+  .phone-group input {
+    width: 100%;
+  }
+}

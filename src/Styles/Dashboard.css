@@ -1,0 +1,118 @@
+.userlogin-text {
+  position: relative;
+  font-size: 16px;
+  color: #31373b;
+  font-weight: 500;
+  cursor: pointer;
+  z-index: 1000;
+  transition: color 0.3s ease;
+}
+
+.userlogin-text:hover {
+  color: #005fa3;
+}
+
+/* ✅ NEW: Container for Login + Logout buttons */
+.userlogin-container {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  display: flex;
+  gap: 20px;
+  z-index: 1000;
+}
+
+/* Dashboard Wrapper */
+.dashboard-wrapper {
+  min-height: 100vh;
+  padding: 40px;
+  background-image: url('../assets/pic1transparency.JPG');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  backdrop-filter: blur(2px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Tab Navigation */
+.dashboard-tabs {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 30px;
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 16px 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.dashboard-tabs span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0a4f8b;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.dashboard-tabs span:hover {
+  color: #cc5500;
+}
+
+/* Content Area */
+.dashboard-content {
+  width: 100%;
+  max-width: 600px;
+  background-color: rgba(255,255,255,0.95);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Shared Form Styles */
+.dashboard-content form {
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-content input,
+.dashboard-content select {
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.dashboard-content button {
+  padding: 12px;
+  background-color: #cc5500;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dashboard-content button:hover {
+  background-color: #aa4400;
+}
+
+/* Booking History */
+.booking-history {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+}
+
+.booking-history h4 {
+  margin-bottom: 10px;
+  color: #0a4f8b;
+}
+
+.booking-history p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #333;
+}
